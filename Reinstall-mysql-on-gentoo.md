@@ -9,6 +9,14 @@ aktualizace portage
 emaint -a sync
 !emerge --oneshot portage
 
+vymazani stare mysql
+---------------------
+emerge -C dev-db/mysql
+rm -rf /var/lib/mysql
+rm -rf /var/log/mysql
+rm -rf /usr/share/mysql
+rm -rf /etc/mysql
+
 instalace
 ---------
 
