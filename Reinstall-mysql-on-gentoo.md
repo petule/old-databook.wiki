@@ -1,20 +1,20 @@
 aktualizace systemu
 -------------------
-equo update
-equo upgrade
+1. equo update
+2. equo upgrade
 
 
 aktualizace portage
 --------------------
-emaint -a sync
+1. emaint -a sync
 
 vymazani stare mysql
 ---------------------
-emerge -C dev-db/mysql
-rm -rf /var/lib/mysql
-rm -rf /var/log/mysql
-rm -rf /usr/share/mysql
-rm -rf /etc/mysql
+1. emerge -C dev-db/mysql
+2. rm -rf /var/lib/mysql
+3. rm -rf /var/log/mysql
+4. rm -rf /usr/share/mysql
+5. rm -rf /etc/mysql
 
 instalace
 ---------
