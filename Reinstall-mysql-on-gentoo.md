@@ -1,13 +1,12 @@
 aktualizace systemu
 -------------------
-equo update 
+equo update
 equo upgrade
 
 
 aktualizace portage
 --------------------
 emaint -a sync
-!emerge --oneshot portage
 
 vymazani stare mysql
 ---------------------
